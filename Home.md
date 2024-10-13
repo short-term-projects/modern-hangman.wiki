@@ -29,5 +29,7 @@
 | 10.20        | 2차 기획             |
 | 10.20 ~ 10.26| 2차 개발             |
 
+[프론트엔드 기술문서](https://github.com/short-term-projects/modern-hangman/wiki/FrontEnd-Plan)
+
 
 
